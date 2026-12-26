@@ -110,6 +110,7 @@ The output folder contains:
 - `alpha_diversity_16S_metadata_plots.png`
 - `alpha_diversity_ITS_metadata_plots.png`
 - Overall statistical results, pairwise tests, and correlations by fermentation treatment in CSV files.
+  
 
 ![FAIRferm workflow](Images/alpha_diversity_16S_metadata_plots.png)
 
@@ -122,6 +123,8 @@ Rscript scripts/beta-diversity.r data
 The script infers treatment labels from the sample-name prefix before the first number (for example, `FBSP1a` becomes `FBSP`). Use consistent sample names that begin with the treatment prefix followed by a number.
 
 The `data/beta_diversity_results/` folder contains 16S and ITS Bray–Curtis PCoA figures (PNG and PDF), distance matrices, coordinates, eigenvalues, PERMANOVA and PERMDISP results, and correlations by treatment when numeric metadata features are found.
+
+![FAIRferm workflow](Images/beta_diversity_PCoA.png)
 
 ### Metabolomics heatmap
 
@@ -138,6 +141,8 @@ data/metabolomics_heatmap_results/
 
 Keep only one metabolite `.xlsx` workbook in the data directory so the script can identify it unambiguously.
 
+![FAIRferm workflow](Images/metabolite_heatmap_clustered_metadata.png)
+
 ### Taxonomy heatmaps
 
 ```bash
@@ -150,6 +155,8 @@ The `data/taxonomy_heatmap_results/` folder contains:
 
 - `16S_taxonomy_heatmap_top100_clustered_metadata.png`
 - `ITS_taxonomy_heatmap_top100_clustered_metadata.png` (when an ITS table is present)
+
+![FAIRferm workflow](Images/16S_taxonomy_heatmap_top100_clustered_metadata.png)
 
 ## 5. Run all four from the Linux terminal
 
