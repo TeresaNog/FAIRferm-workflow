@@ -111,7 +111,7 @@ The output folder contains:
 - `alpha_diversity_ITS_metadata_plots.png`
 - Overall statistical results, pairwise tests, and correlations by fermentation treatment in CSV files.
 
-!(Images/16S_taxonomy_heatmap_top100_clustered_metadata.png)
+![FAIRferm workflow](Images/alpha_diversity_16S_metadata_plots.png)
 
 ### Beta diversity
 
