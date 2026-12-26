@@ -58,6 +58,8 @@ Only include the files needed for the analyses you intend to run. The beta-diver
 
 Linux filenames are case-sensitive. The commands below use the script filenames you specified; make sure the committed filenames match exactly, including the lower-case `.r` extension.
 
+The **Synthetic_dataset** folder provides an example of how the input files for the scripts should be organised and can also be used for testing purposes.
+
 ## 3. Input data formats
 
 ### Metadata:
