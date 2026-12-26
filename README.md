@@ -111,6 +111,8 @@ The output folder contains:
 - `alpha_diversity_ITS_metadata_plots.png`
 - Overall statistical results, pairwise tests, and correlations by fermentation treatment in CSV files.
 
+!(images/alpha_diversiy_16S_metadata_plots.png)
+
 ### Beta diversity
 
 ```bash
