@@ -124,7 +124,7 @@ The script infers treatment labels from the sample-name prefix before the first 
 
 The `data/beta_diversity_results/` folder contains 16S and ITS Bray–Curtis PCoA figures (PNG and PDF), distance matrices, coordinates, eigenvalues, PERMANOVA and PERMDISP results, and correlations by treatment when numeric metadata features are found.
 
-![FAIRferm workflow](Images/beta_diversity_PCoA.png)
+![FAIRferm workflow](Images/16S_beta_diversity_PCoA.png)
 
 ### Metabolomics heatmap
 
